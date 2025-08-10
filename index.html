@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Job Tracker Pro</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Job Tracker Pro</h1>
+
+    <form id="job-form">
+      <input type="text" placeholder="Company Name" id="company" required />
+      <input type="text" placeholder="Job Role" id="role" required />
+      <input type="url" placeholder="Job Link" id="link" required />
+      <select id="status">
+        <option>Applied</option>
+        <option>Interview</option>
+        <option>Offer</option>
+        <option>Rejected</option>
+      </select>
+      <input type="date" id="date" required />
+      <button type="submit">Add Job</button>
+    </form>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Company</th>
+          <th>Role</th>
+          <th>Status</th>
+          <th>Date</th>
+          <th>Link</th>
+        </tr>
+      </thead>
+      <tbody id="job-list"></tbody>
+    </table>
+
+    <script src="script.js"></script>
+  </body>
+</html>
